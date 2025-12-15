@@ -1,0 +1,59 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  background: white;
+  color: black;
+}
+
+.app {
+  padding: 20px;
+  background: white;
+  min-height: 100vh;
+  color: black;
+}
+
+.filters {
+  margin-bottom: 10px;
+}
+
+.filters input,
+.filters select,
+.filters button {
+  background: white;
+  color: black;
+  border: 1px solid #ccc;
+  padding: 8px;
+}
+
+.click-here {
+  cursor: pointer;
+  color: #007bff;
+  text-decoration: underline;
+}
+
+.title-cell {
+  max-width: 200px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.drawer-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: white;
+}
+
+.drawer {
+  position: fixed;
+  right: 0;
+  top: 0;
+  width: 380px;
+  height: 100%;
+  background: white;
+  padding: 20px;
+  overflow-y: auto;
+}
